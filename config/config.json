@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "europe-file-upload-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/europeFileUpload/EuropeFileUploadWebPart.js",
+          "manifest": "./src/webparts/europeFileUpload/EuropeFileUploadWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EuropeFileUploadWebPartStrings": "lib/webparts/europeFileUpload/loc/{locale}.js"
+  }
+}

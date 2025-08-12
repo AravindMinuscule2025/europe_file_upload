@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "europe-file-upload-client-side-solution",
+    "id": "b6549b72-ce2a-40ce-bed9-7112486ea771",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "europe_file_upload description"
+      },
+      "longDescription": {
+        "default": "europe_file_upload description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "europe-file-upload Feature",
+        "description": "The feature that activates elements of the europe-file-upload solution.",
+        "id": "3c55f94b-f9df-4a9c-9e84-31b6f49c7f1a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/europe-file-upload.sppkg"
+  }
+}

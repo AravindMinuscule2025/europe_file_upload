@@ -1,0 +1,25 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.europeFileUpload {
+   padding: 10  px;
+
+  
+
+}
+
+.customButtonStyles {
+//   border-radius: 50px;
+  background-color:#4c9ef5;
+  border: none;
+}
+.headerButtons{
+ display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  margin-bottom: 10px;
+  margin-left: 20px;
+}
+.rightButtons {
+  display: flex;
+  gap: 10px;
+}

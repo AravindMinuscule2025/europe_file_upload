@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.17.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "europe-file-upload",
+    "libraryId": "b6549b72-ce2a-40ce-bed9-7112486ea771",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "europe_file_upload",
+    "solutionShortDescription": "europe_file_upload description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
